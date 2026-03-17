@@ -10,7 +10,7 @@ while opcion != 10:
     except ValueError:
              
              print("Error")
-             
+             continue
 #circulo
     if escoger ==  1:
         try:
